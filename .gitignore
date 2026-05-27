@@ -1,0 +1,26 @@
+# Environment and secrets
+.env
+*.env
+
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs and runtime artifacts
+*.log
+data/logs/*.log
+
+# Generated data
+data/raw/breeze/*.json
+data/parquet/**
+!data/parquet/.gitkeep
+
+# OS/editor
+.DS_Store
+.vscode/
